@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cast</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      font-family: Inter, system-ui, sans-serif;
+    }
+    .pane {
+      display: grid;
+      place-items: center;
+      gap: 40px;
+      padding: 32px;
+    }
+    .ceramic { background: #F5F5F5; }
+    .carbon { background: #070707; }
+    .sizes {
+      display: flex;
+      align-items: flex-end;
+      gap: 24px;
+    }
+    .n {
+      display: grid;
+      justify-items: center;
+      gap: 8px;
+      font-size: 10px;
+      letter-spacing: 0.12em;
+    }
+    .ceramic .n { color: #9a9a9a; }
+    .carbon .n { color: #5a5a5a; }
+  </style>
+</head>
+<body>
+  <div class="pane ceramic">
+    <gl-cast size="160"></gl-cast>
+    <div class="sizes">
+      <div class="n"><gl-cast size="16" compact></gl-cast>16</div>
+      <div class="n"><gl-cast size="24"></gl-cast>24</div>
+      <div class="n"><gl-cast size="32"></gl-cast>32</div>
+      <div class="n"><gl-cast size="48"></gl-cast>48</div>
+    </div>
+  </div>
+  <div class="pane carbon">
+    <gl-cast size="160"></gl-cast>
+    <div class="sizes">
+      <div class="n"><gl-cast size="16" compact></gl-cast>16</div>
+      <div class="n"><gl-cast size="24"></gl-cast>24</div>
+      <div class="n"><gl-cast size="32"></gl-cast>32</div>
+      <div class="n"><gl-cast size="48"></gl-cast>48</div>
+    </div>
+  </div>
+  <script type="module" src="./src/gl-cast.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" role="img" aria-label="Loading">
+  <title>Loading</title>
+  <style>
+    .wings, .core, .drop { fill: #110FFF; }
+    .core {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: receive 1.9s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .drop {
+      offset-path: path("M50 13 L50 42");
+      offset-rotate: 0deg;
+      animation: drop 1.9s cubic-bezier(0.55, 0.06, 0.9, 0.35) infinite;
+    }
+    @keyframes drop {
+      0% { offset-distance: 0%; opacity: 0; }
+      8% { opacity: 1; }
+      52% { offset-distance: 100%; opacity: 1; }
+      58% { offset-distance: 100%; opacity: 0; }
+      100% { offset-distance: 100%; opacity: 0; }
+    }
+    @keyframes receive {
+      0%, 48% { transform: scale(1); }
+      58% { transform: scale(1.18); }
+      72%, 100% { transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .drop { animation: none; opacity: 0; }
+      .core { animation: none; }
+    }
+  </style>
+  <g transform="translate(12.4 10.4) scale(0.77)">
+    <polygon class="wings" points="44.26 32.35 27.72 67.12 43.29 74.9 0 91.93 44.26 0 44.26 32.35"/>
+    <polygon class="wings" points="53.5 32.35 70.04 67.12 54.47 74.9 97.76 91.93 53.5 0 53.5 32.35"/>
+    <polygon class="core" points="48.64 43.78 58.33 62.94 48.64 67.69 39.47 62.92 48.64 43.78"/>
+  </g>
+  <polygon class="drop" points="0,-6.8 4.1,1.6 0,3.7 -4.1,1.6"/>
+</svg>
